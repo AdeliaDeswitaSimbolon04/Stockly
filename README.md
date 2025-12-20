@@ -75,7 +75,7 @@ Digunakan untuk pertukaran data antara aplikasi Flutter dan backend PHP.
 Langkah-langkah untuk menjalankan aplikasi Stockly adalah sebagai berikut:
 
 1. Pastikan Flutter SDK telah terpasang pada perangkat->flutter --version
-2. Clone repository aplikasi -> git clone https://github.com/username/stockly.git
+2. Clone repository aplikasi -> git clone https://github.com/AdeliaDeswitaSimbolon04/Stockly.git
 3. Masuk ke direktori project -> cd stockly
 4. Install seluruh dependencies yang dibutuhkan -> flutter pub get
 5. Pastikan emulator atau perangkat Android telah terhubung -> flutter devices
